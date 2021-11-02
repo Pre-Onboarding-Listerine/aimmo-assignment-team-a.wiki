@@ -1,5 +1,9 @@
 Welcome to the Wanted wiki!
 
+### 배포 주소
+
+http://anotherpro.pythonanywhere.com/
+
 ### 역할
 
 - 장현호 : 검색, 배포 서포터

@@ -1,4 +1,6 @@
-### `BASE_URL/api`
+# `BASE_URL/api`
+
+# 인증 인가
 
 ## 회원가입 `POST` `/users/signup`
 
@@ -25,6 +27,15 @@
 	password,
 }
 ```
+
+## 로그아웃 `DELETE` `/user/signout`
+
+```python
+# request
+{}
+```
+
+# 포스트
 
 ## 포스트 조회 `GET` `/posting`
 
@@ -77,6 +88,8 @@
 # request
 {}
 ```
+
+# 댓글
 
 ## 댓글 생성 `POST` `/posting/<id:int>/comment`
 
